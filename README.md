@@ -61,6 +61,8 @@ Python does the math first and writes out the facts, each one with its source. T
 
 If it answers with something that wasn't on the list, the report gets thrown out. The report also has a section for what's missing, so if I don't know why the stock moved, it says that.
 
+Every attempt gets saved, even the failed ones. `make learning` then checks each saved report with fixed Python rules: do the numbers match, was the data fresh, did it brag about growth while margins fell. Anything it finds goes in a table with the evidence. A surprising stock move never counts as a mistake. This is the first part of a learning system, so nothing it finds changes future reports yet.
+
 The model is `qwen2.5:3b`, which is small enough to run on my M2 Mac with 8 GB of memory.
 
 ## First run numbers
@@ -154,6 +156,7 @@ Run reports last, since it needs the prices and filings first. You only have to 
 
 ```bash
 make sec-summary      # latest quarter for both companies
+make learning         # check saved reports for mistakes
 make test             # run the tests
 make lint             # check the code
 make verify           # lint, then test on a temporary database
@@ -179,6 +182,8 @@ src/stock_intelligence/
     sources.py            news and earnings documents
     analytics.py          growth, margins, moving averages, backtest
     reports.py            daily report
+    evaluation.py         checks saved reports for mistakes
+    market_calendar.py    which days the market is open
     jobs.py               runs the jobs n8n asks for
 tests/                    tests
 ```

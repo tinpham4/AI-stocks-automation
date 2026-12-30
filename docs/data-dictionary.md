@@ -29,6 +29,17 @@ quarterly and 52 or 53 weeks as annual. Q2 and Q3 cumulative durations ending
 on the report date are YTD. Other durations retain the label `other`.
 An instant such as a balance-sheet value has a null start.
 
+## Report evaluation tables
+
+Migration `0005` adds these. Existing tables are unchanged.
+
+- `ai_report_runs`: one row per generation attempt, with model, prompt version,
+  parameters, evidence, raw answer, status, and the failed stage if any.
+- `report_evaluations`: one row per report and evaluator version, with the result
+  of each check and why any check was skipped.
+- `report_mistakes`: one row per detected problem, linked to a report or attempt,
+  with category, severity, verification, confidence, root cause and evidence.
+
 ## `companies`
 
 Permanent issuer identity. `cik` is stored as ten-character text so leading

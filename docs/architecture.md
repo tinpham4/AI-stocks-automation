@@ -101,6 +101,27 @@ Malformed output remains on `ai_report_runs`; it is never inserted as a valid
 `ai_reports` row. Reports progress through generated, schema-valid,
 evidence-valid, and published states.
 
+## Report evaluation
+
+`generate()` writes an `ai_report_runs` row for every attempt, including the raw
+answer and the stage that failed. An unchanged evidence bundle still returns the
+saved report without a new attempt. One company failing does not stop the other,
+but the job is still marked failed.
+
+The `learning` job (`evaluation.py`) applies fixed rules to each saved report. No
+LLM is involved. Financial facts are limited to those stored by the report's
+creation time. Forecasts and later prices are not read, so a stock move cannot
+make a report wrong. Price refreshes overwrite rows, so a mismatch after a later
+refresh is held for review instead of being called a calculation error.
+
+Mistakes are labelled `ingestion`, `calculation`, `evidence_gap` (Python never
+offered the fact), `interpretation` (the model chose badly) or `service`. Exact
+checks are `confirmed`. Rules that need judgment are `needs_review`.
+
+`mistake_key` makes reruns safe. `pattern` links the same problem across reports.
+The ingestion login cannot update evaluations or mistakes. Lessons, review,
+retrieval, live forecasts and the n8n schedule are later phases.
+
 ## Phase 4 orchestration boundary
 
 n8n runs in a Node-based container and should not be assumed to share the host

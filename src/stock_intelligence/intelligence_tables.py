@@ -2,6 +2,7 @@
 
 from sqlalchemy import (
     BigInteger,
+    CheckConstraint,
     Column,
     Date,
     DateTime,
@@ -102,4 +103,71 @@ calls = Table(
     identity(),
     timestamp("requested_at"),
     Column("operation", Text, nullable=False),
+)
+report_runs = Table(
+    "ai_report_runs",
+    metadata,
+    identity(),
+    Column("company_id", ForeignKey("companies.id"), nullable=False),
+    Column("report_id", ForeignKey("ai_reports.id"), unique=True),
+    Column("model", Text, nullable=False),
+    Column("prompt_version", String(32), nullable=False),
+    Column("parameters", JSONB, nullable=False),
+    Column("evidence", JSONB),
+    Column("context_hash", String(64)),
+    Column("raw_response", Text),
+    Column("status", String(16), nullable=False, server_default="started"),
+    Column("error_stage", String(16)),
+    Column("error_class", String(128)),
+    timestamp("started_at"),
+    Column("finished_at", DateTime(timezone=True)),
+    CheckConstraint("status IN ('started','published','failed')", name="ck_report_runs_status"),
+    CheckConstraint(
+        "(status = 'published') = (report_id IS NOT NULL)", name="ck_report_runs_published"
+    ),
+    CheckConstraint(
+        "(status = 'failed') = (error_stage IS NOT NULL)", name="ck_report_runs_failed"
+    ),
+    Index("ix_report_runs_recent", "company_id", "started_at"),
+)
+evaluations = Table(
+    "report_evaluations",
+    metadata,
+    identity(),
+    Column("report_id", ForeignKey("ai_reports.id"), nullable=False),
+    Column("evaluator_version", String(32), nullable=False),
+    Column("checks", JSONB, nullable=False),
+    Column("passed", Integer, nullable=False),
+    Column("failed", Integer, nullable=False),
+    Column("skipped", Integer, nullable=False),
+    timestamp("evaluated_at"),
+    UniqueConstraint("report_id", "evaluator_version"),
+)
+mistakes = Table(
+    "report_mistakes",
+    metadata,
+    identity(),
+    Column("mistake_key", String(64), unique=True, nullable=False),
+    Column("company_id", ForeignKey("companies.id"), nullable=False),
+    Column("report_id", ForeignKey("ai_reports.id")),
+    Column("run_id", ForeignKey("ai_report_runs.id")),
+    Column("evaluator_version", String(32), nullable=False),
+    Column("rule", String(64), nullable=False),
+    Column("pattern", Text, nullable=False),
+    Column("category", String(16), nullable=False),
+    Column("severity", String(8), nullable=False),
+    Column("verification", String(16), nullable=False),
+    Column("confidence", Numeric(3, 2), nullable=False),
+    Column("root_cause", Text, nullable=False),
+    Column("evidence", JSONB, nullable=False),
+    timestamp("detected_at"),
+    CheckConstraint("report_id IS NOT NULL OR run_id IS NOT NULL", name="ck_mistakes_origin"),
+    CheckConstraint(
+        "category IN ('ingestion','calculation','evidence_gap','interpretation','service')",
+        name="ck_mistakes_category",
+    ),
+    CheckConstraint("severity IN ('low','medium','high')", name="ck_mistakes_severity"),
+    CheckConstraint("verification IN ('confirmed','needs_review')", name="ck_mistakes_verified"),
+    CheckConstraint("confidence BETWEEN 0 AND 1", name="ck_mistakes_confidence"),
+    Index("ix_mistakes_pattern", "pattern", "detected_at"),
 )

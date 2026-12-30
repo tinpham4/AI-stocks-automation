@@ -17,6 +17,7 @@ from sqlalchemy.dialects.postgresql import insert
 from stock_intelligence.analytics import prices, query
 from stock_intelligence.config import Settings
 from stock_intelligence.db import create_database_engine
+from stock_intelligence.evaluation import evaluate_all
 from stock_intelligence.intelligence_tables import alerts
 from stock_intelligence.models import IngestionRun
 from stock_intelligence.reports import generate
@@ -24,7 +25,7 @@ from stock_intelligence.sec_service import ingest_sec
 from stock_intelligence.services import ingest_daily_prices
 from stock_intelligence.sources import collect_documents, import_news
 
-JOBS = ("filings", "news", "prices", "reports")
+JOBS = ("filings", "news", "prices", "reports", "learning")
 SYMBOLS = ["AMD", "NVDA"]
 
 
@@ -98,11 +99,20 @@ def execute(engine: Engine, settings: Settings, job: str) -> int:
         ):
             notify(engine, "news", str(item["id"]), item["title"])
         return count
+    if job == "learning":
+        return evaluate_all(engine)
     if job != "reports":
         raise ValueError("Unknown job")
     saved = 0
+    failed = []
     for symbol in SYMBOLS:
-        saved += generate(engine, symbol)
+        try:
+            saved += generate(engine, symbol)
+        except Exception as exc:
+            # The attempt is already recorded. Let the other company continue.
+            logging.error("%s report failed: %s", symbol, type(exc).__name__)
+            failed.append(symbol)
+            continue
         row = query(
             engine,
             """SELECT report,report_date FROM ai_reports
@@ -116,6 +126,8 @@ def execute(engine: Engine, settings: Settings, job: str) -> int:
             symbol + str(row["report_date"]),
             f"{symbol} · {row['report']['summary']}",
         )
+    if failed:
+        raise RuntimeError("Report failed for " + ", ".join(failed) + ". See ai_report_runs.")
     return saved
 
 

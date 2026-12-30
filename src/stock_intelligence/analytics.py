@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from datetime import timedelta
+from datetime import datetime, timedelta
 from typing import Any
 
 import numpy as np
@@ -62,7 +62,8 @@ def indicators(frame: pd.DataFrame) -> pd.DataFrame:
     return df.replace([np.inf, -np.inf], np.nan)
 
 
-def statements(engine: Engine, symbol: str) -> list[Row]:
+def statements(engine: Engine, symbol: str, known_at: datetime | None = None) -> list[Row]:
+    """Quarterly statements. known_at limits them to facts stored by that moment."""
     facts = query(
         engine,
         """
@@ -72,10 +73,13 @@ def statements(engine: Engine, symbol: str) -> list[Row]:
         FROM sec_financials WHERE symbol=:symbol AND fiscal_year IS NOT NULL
             AND concept=ANY(:concepts) AND form_type IN ('10-Q','10-K','10-Q/A','10-K/A')
             AND filing_date <= CURRENT_DATE AND period_type <> 'other'
+            AND (CAST(:known_at AS timestamptz) IS NULL
+                OR (ingested_at <= :known_at AND coalesce(accepted_at, ingested_at) <= :known_at))
         ORDER BY filing_date, accession_number
     """,
         symbol=symbol,
         concepts=list(METRICS),
+        known_at=known_at,
     )
     return quarterly(facts)
 

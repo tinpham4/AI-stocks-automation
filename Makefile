@@ -3,7 +3,7 @@ DOCKER := $(if $(wildcard $(HOME)/.docker/bin/docker),$(HOME)/.docker/bin/docker
 PY = env -u DATABASE_URL -u DATABASE_OWNER_URL -u DATABASE_READER_URL PYTHONPATH=src .venv/bin/python
 
 .PHONY: install test lint verify services-up services-down migrate workflows start prices news
-.PHONY: reports filings ingest-prices ingest-sec sec-summary parse-document check-dashboard
+.PHONY: reports learning filings ingest-prices ingest-sec sec-summary parse-document check-dashboard
 
 install:
 	.venv/bin/python -m pip install -e '.[dev,dashboard]'
@@ -37,7 +37,7 @@ start: migrate
 check-dashboard:
 	$(PY) scripts/check_dashboard.py
 
-prices filings news reports:
+prices filings news reports learning:
 	$(PY) -m stock_intelligence.jobs $@
 
 ingest-prices: prices
