@@ -30,4 +30,6 @@ for symbol in ("AMD", "NVDA"):
             assert app.get("download_button")
         if view == "Research":
             assert len(app.metric) == 3
+        if view == "Learning":
+            assert any("Verified lessons" in e.proto.body for e in app.get("html"))
         print(symbol, view, "OK")

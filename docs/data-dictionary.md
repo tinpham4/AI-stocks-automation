@@ -40,6 +40,28 @@ Migration `0005` adds these. Existing tables are unchanged.
 - `report_mistakes`: one row per detected problem, linked to a report or attempt,
   with category, severity, verification, confidence, root cause and evidence.
 
+## Lesson tables
+
+Migration `0006` adds these and a `memory` column on `ai_report_runs`.
+
+- `lessons`: identity, company (null means both), topic, rule and source mistake.
+- `lesson_versions`: the append-only history, with wording, condition, companion
+  fact, status, confidence, action, reason and who made the change.
+- `report_feedback`: comments on reports and verdicts on mistakes.
+- `report_lessons`: which lesson version influenced which attempt, with rank and score.
+- `current_lessons`: view of the latest version with support, times retrieved and
+  last use.
+- `current_mistakes`: view that applies the latest verdict to each mistake.
+
+## Forecast tables
+
+Migration `0007` adds these.
+
+- `forecasts`: target session, predicted open-to-close return, input features, model
+  version and training range. One per company, session and model version.
+- `forecast_outcomes`: the prices used, actual return, error (predicted minus
+  actual) and whether the direction was right, or `void`.
+
 ## `companies`
 
 Permanent issuer identity. `cik` is stored as ten-character text so leading

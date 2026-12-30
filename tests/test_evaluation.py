@@ -2,7 +2,6 @@
 
 import importlib.util
 import json
-import os
 from dataclasses import replace
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
@@ -13,7 +12,6 @@ from sqlalchemy import text
 
 from stock_intelligence import jobs, reports
 from stock_intelligence.analytics import query
-from stock_intelligence.db import create_database_engine
 from stock_intelligence.evaluation import (
     SCHEDULE,
     Context,
@@ -232,16 +230,6 @@ def test_one_company_failing_does_not_block_the_other(monkeypatch):
     with pytest.raises(RuntimeError, match="AMD"):
         jobs.execute(None, None, "reports")
     assert seen == ["AMD", "NVDA", "NVDAx"]
-
-
-@pytest.fixture
-def engine():
-    url = os.getenv("TEST_DATABASE_URL")
-    if not url:
-        pytest.skip("requires an isolated TEST_DATABASE_URL")
-    engine = create_database_engine(url)
-    yield engine
-    engine.dispose()
 
 
 def test_attempts_evaluations_and_reruns_persist(engine, monkeypatch):

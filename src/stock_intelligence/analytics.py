@@ -176,35 +176,53 @@ def quarterly(facts: list[Row]) -> list[Row]:
     return sorted(results.values(), key=lambda r: r["end"], reverse=True)
 
 
+FEATURES = ["lag", "week", "risk"]
+MIN_TRAINING = 40
+MAX_TRAINING = 252
+
+
+def features(close: pd.Series) -> pd.DataFrame:
+    """Model inputs known at each close. They may only be used for a later session."""
+    daily = close.pct_change(fill_method=None)
+    return pd.DataFrame(
+        {
+            "lag": daily,
+            "week": close.pct_change(5, fill_method=None),
+            "risk": daily.rolling(10).std(),
+        }
+    )
+
+
+def ridge(train: pd.DataFrame, inputs: pd.Series) -> float:
+    """Fit standardized features on past sessions and predict one open-to-close return."""
+    x = train[FEATURES].to_numpy(dtype=float)
+    y = train["actual"].to_numpy(dtype=float)
+    mean = x.mean(axis=0)
+    scale = x.std(axis=0)
+    scale[scale == 0] = 1
+    z = (x - mean) / scale
+    weights = np.linalg.solve(z.T @ z + 10 * np.eye(len(FEATURES)), z.T @ (y - y.mean()))
+    return float(y.mean() + ((inputs[FEATURES].to_numpy(dtype=float) - mean) / scale) @ weights)
+
+
+def training_sample(frame: pd.DataFrame) -> pd.DataFrame:
+    sample = features(frame["close"]).shift(1)
+    sample["actual"] = frame["close"] / frame["open"] - 1
+    return sample.replace([np.inf, -np.inf], np.nan).dropna()
+
+
 def backtest(frame: pd.DataFrame, fee_bps: float = 5) -> pd.DataFrame:
     """Expanding ridge fit. Predict next open-to-close return from prior closes only."""
     frame = frame.sort_index()
     if not frame.index.is_unique:
         raise ValueError("Duplicate trading dates")
-    close = frame["close"]
-    sample = pd.DataFrame(
-        {
-            "lag": close.pct_change(fill_method=None),
-            "week": close.pct_change(5, fill_method=None),
-            "risk": close.pct_change(fill_method=None).rolling(10).std(),
-        }
-    ).shift(1)
-    sample["actual"] = close / frame["open"] - 1
-    sample = sample.replace([np.inf, -np.inf], np.nan).dropna()
-    predictions = []
-    for i in range(40, len(sample)):
-        # Limit the trailing training window to one trading year.
-        train = sample.iloc[max(0, i - 252) : i]
-        x = train.iloc[:, :3].to_numpy(dtype=float)
-        y = train["actual"].to_numpy(dtype=float)
-        mean = x.mean(axis=0)
-        scale = x.std(axis=0)
-        scale[scale == 0] = 1
-        z = (x - mean) / scale
-        weights = np.linalg.solve(z.T @ z + 10 * np.eye(3), z.T @ (y - y.mean()))
-        features = sample.iloc[i, :3].to_numpy(dtype=float)
-        predictions.append(float(y.mean() + ((features - mean) / scale) @ weights))
-    out = sample.iloc[40:][["actual"]].copy()
+    sample = training_sample(frame)
+    # Limit the trailing training window to one trading year.
+    predictions = [
+        ridge(sample.iloc[max(0, i - MAX_TRAINING) : i], sample.iloc[i])
+        for i in range(MIN_TRAINING, len(sample))
+    ]
+    out = sample.iloc[MIN_TRAINING:][["actual"]].copy()
     out["forecast"] = predictions
     cost = fee_bps / 10000
     out["strategy"] = np.where(out["forecast"] > cost, out["actual"] - cost, 0)

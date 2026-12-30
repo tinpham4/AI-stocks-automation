@@ -18,7 +18,9 @@ from stock_intelligence.analytics import prices, query
 from stock_intelligence.config import Settings
 from stock_intelligence.db import create_database_engine
 from stock_intelligence.evaluation import evaluate_all
+from stock_intelligence.forecasts import create_forecasts, score_forecasts
 from stock_intelligence.intelligence_tables import alerts
+from stock_intelligence.memory import propose
 from stock_intelligence.models import IngestionRun
 from stock_intelligence.reports import generate
 from stock_intelligence.sec_service import ingest_sec
@@ -100,7 +102,7 @@ def execute(engine: Engine, settings: Settings, job: str) -> int:
             notify(engine, "news", str(item["id"]), item["title"])
         return count
     if job == "learning":
-        return evaluate_all(engine)
+        return learn(engine)
     if job != "reports":
         raise ValueError("Unknown job")
     saved = 0
@@ -129,6 +131,21 @@ def execute(engine: Engine, settings: Settings, job: str) -> int:
     if failed:
         raise RuntimeError("Report failed for " + ", ".join(failed) + ". See ai_report_runs.")
     return saved
+
+
+def learn(engine: Engine) -> int:
+    """Each step runs even if an earlier one failed. The job still reports the failure."""
+    done = 0
+    failed = []
+    for step in (evaluate_all, propose, score_forecasts, create_forecasts):
+        try:
+            done += step(engine)
+        except Exception as exc:
+            logging.error("%s failed: %s", step.__name__, type(exc).__name__)
+            failed.append(step.__name__)
+    if failed:
+        raise RuntimeError("Learning steps failed: " + ", ".join(failed))
+    return done
 
 
 def run_job(engine: Engine, settings: Settings, job: str) -> int:

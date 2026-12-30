@@ -1,5 +1,6 @@
 """Install the project's named workflows and a dedicated encrypted n8n credential."""
 
+import argparse
 import json
 import secrets
 import shutil
@@ -15,6 +16,7 @@ JOBS = {
     "filings": "0 30 17 * * 1-5",
     "news": "0 0 18 * * 1-5",
     "reports": "0 20 18 * * 1-5",
+    "learning": "0 30 18 * * 1-5",
 }
 CREDENTIAL = "stocksLocalKey01"
 CONTAINER = "stock-intelligence-n8n-1"
@@ -70,7 +72,7 @@ def docker(*args, data=None):
     subprocess.run([binary, *args], input=data, text=True, check=True)
 
 
-def install():
+def install(only=None):
     config = ROOT / ".env"
     token = dotenv_values(config).get("RUNNER_TOKEN")
     if not token:
@@ -85,8 +87,12 @@ def install():
             "data": {"name": "X-Stock-Token", "value": token},
         }
     ]
-    workflows = [workflow(name, cron) for name, cron in JOBS.items()]
-    for kind, items in [("credentials", creds), ("workflow", workflows)]:
+    workflows = [workflow(name, cron) for name, cron in JOBS.items() if only in (None, name)]
+    # A single added workflow reuses the credential that is already in n8n.
+    imports = (
+        [("workflow", workflows)] if only else [("credentials", creds), ("workflow", workflows)]
+    )
+    for kind, items in imports:
         # No token in process arguments, exported workflows or terminal output.
         script = (
             "set -eu; umask 077; f=$(mktemp /tmp/stocks.XXXXXX); "
@@ -99,4 +105,6 @@ def install():
 
 
 if __name__ == "__main__":
-    install()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--only", choices=JOBS, help="add or update one workflow")
+    install(parser.parse_args().only)

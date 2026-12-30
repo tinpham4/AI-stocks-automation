@@ -3,7 +3,7 @@ DOCKER := $(if $(wildcard $(HOME)/.docker/bin/docker),$(HOME)/.docker/bin/docker
 PY = env -u DATABASE_URL -u DATABASE_OWNER_URL -u DATABASE_READER_URL PYTHONPATH=src .venv/bin/python
 
 .PHONY: install test lint verify services-up services-down migrate workflows start prices news
-.PHONY: reports learning filings ingest-prices ingest-sec sec-summary parse-document check-dashboard
+.PHONY: reviewer compare-lessons reports learning filings ingest-prices ingest-sec sec-summary parse-document check-dashboard
 
 install:
 	.venv/bin/python -m pip install -e '.[dev,dashboard]'
@@ -29,7 +29,13 @@ migrate: services-up
 	$(PY) -m alembic upgrade head
 
 workflows: migrate
-	$(PY) automation/install.py
+	$(PY) automation/install.py $(if $(ONLY),--only $(ONLY))
+
+reviewer: migrate
+	$(PY) scripts/create_reviewer.py
+
+compare-lessons:
+	$(PY) -m stock_intelligence.comparison $(ARGS)
 
 start: migrate
 	$(PY) scripts/start.py

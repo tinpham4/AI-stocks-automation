@@ -56,3 +56,19 @@ def expected_price_date(moment: datetime) -> date:
     while not is_session(day):
         day -= timedelta(days=1)
     return day
+
+
+def next_session(day: date) -> date:
+    day += timedelta(days=1)
+    while not is_session(day):
+        day += timedelta(days=1)
+    return day
+
+
+def session_open(day: date) -> datetime:
+    return datetime.combine(day, time(9, 30), NEW_YORK)
+
+
+def session_close(day: date) -> datetime:
+    """Regular close. On half days this is simply later than necessary."""
+    return datetime.combine(day, time(16), NEW_YORK)

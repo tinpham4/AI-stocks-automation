@@ -62,3 +62,7 @@ python_version = "3.12"
 strict = true
 packages = ["stock_intelligence"]
 
+
+[[tool.mypy.overrides]]
+module = "plotly.*"
+ignore_missing_imports = true

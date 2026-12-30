@@ -2,11 +2,13 @@
 
 from sqlalchemy import (
     BigInteger,
+    Boolean,
     CheckConstraint,
     Column,
     Date,
     DateTime,
     ForeignKey,
+    ForeignKeyConstraint,
     Identity,
     Index,
     Integer,
@@ -121,6 +123,7 @@ report_runs = Table(
     Column("error_class", String(128)),
     timestamp("started_at"),
     Column("finished_at", DateTime(timezone=True)),
+    Column("memory", JSONB),
     CheckConstraint("status IN ('started','published','failed')", name="ck_report_runs_status"),
     CheckConstraint(
         "(status = 'published') = (report_id IS NOT NULL)", name="ck_report_runs_published"
@@ -170,4 +173,83 @@ mistakes = Table(
     CheckConstraint("verification IN ('confirmed','needs_review')", name="ck_mistakes_verified"),
     CheckConstraint("confidence BETWEEN 0 AND 1", name="ck_mistakes_confidence"),
     Index("ix_mistakes_pattern", "pattern", "detected_at"),
+)
+lessons = Table(
+    "lessons",
+    metadata,
+    identity(),
+    Column("dedupe_key", String(64), unique=True, nullable=False),
+    Column("company_id", ForeignKey("companies.id")),
+    Column("topic", String(32), nullable=False),
+    Column("rule", String(64)),
+    Column("source_mistake_id", ForeignKey("report_mistakes.id")),
+    timestamp("created_at"),
+)
+lesson_versions = Table(
+    "lesson_versions",
+    metadata,
+    Column("lesson_id", ForeignKey("lessons.id"), primary_key=True),
+    Column("version", Integer, primary_key=True, autoincrement=False),
+    Column("mistake", Text, nullable=False),
+    Column("correction", Text, nullable=False),
+    Column("lesson", Text, nullable=False),
+    Column("applies_when", String(24), nullable=False),
+    Column("companion", String(24)),
+    Column("status", String(16), nullable=False),
+    Column("confidence", Numeric(3, 2), nullable=False),
+    Column("action", String(16), nullable=False),
+    Column("reason", Text, nullable=False),
+    Column("changed_by", Text, server_default=func.current_user(), nullable=False),
+    timestamp("created_at"),
+)
+feedback = Table(
+    "report_feedback",
+    metadata,
+    identity(),
+    Column("report_id", ForeignKey("ai_reports.id")),
+    Column("mistake_id", ForeignKey("report_mistakes.id")),
+    Column("kind", String(16), nullable=False),
+    Column("body", Text, nullable=False),
+    Column("changed_by", Text, server_default=func.current_user(), nullable=False),
+    timestamp("created_at"),
+)
+report_lessons = Table(
+    "report_lessons",
+    metadata,
+    Column("run_id", ForeignKey("ai_report_runs.id"), primary_key=True),
+    Column("lesson_id", BigInteger, primary_key=True),
+    Column("version", Integer, nullable=False),
+    Column("rank", Integer, nullable=False),
+    Column("score", Numeric(10, 6), nullable=False),
+    timestamp("used_at"),
+    ForeignKeyConstraint(
+        ["lesson_id", "version"], ["lesson_versions.lesson_id", "lesson_versions.version"]
+    ),
+)
+forecasts = Table(
+    "forecasts",
+    metadata,
+    identity(),
+    Column("company_id", ForeignKey("companies.id"), nullable=False),
+    Column("target_date", Date, nullable=False),
+    Column("model_version", String(32), nullable=False),
+    Column("predicted_return", Numeric, nullable=False),
+    Column("features", JSONB, nullable=False),
+    Column("trained_through", Date, nullable=False),
+    Column("training_sessions", Integer, nullable=False),
+    timestamp("created_at"),
+    UniqueConstraint("company_id", "target_date", "model_version"),
+)
+forecast_outcomes = Table(
+    "forecast_outcomes",
+    metadata,
+    Column("forecast_id", ForeignKey("forecasts.id"), primary_key=True),
+    Column("status", String(8), nullable=False),
+    Column("open", Numeric(20, 6)),
+    Column("close", Numeric(20, 6)),
+    Column("actual_return", Numeric),
+    Column("error", Numeric),
+    Column("direction_correct", Boolean),
+    Column("price_retrieved_at", DateTime(timezone=True)),
+    timestamp("scored_at"),
 )

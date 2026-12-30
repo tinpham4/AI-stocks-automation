@@ -119,8 +119,51 @@ offered the fact), `interpretation` (the model chose badly) or `service`. Exact
 checks are `confirmed`. Rules that need judgment are `needs_review`.
 
 `mistake_key` makes reruns safe. `pattern` links the same problem across reports.
-The ingestion login cannot update evaluations or mistakes. Lessons, review,
-retrieval, live forecasts and the n8n schedule are later phases.
+The ingestion login cannot update evaluations or mistakes.
+
+## Lessons
+
+`memory.py` has one pre-written template for each rule a lesson can help with. A
+mistake creates one pending lesson per rule. Ingestion, calculation and service
+problems need a repair, so they never create lessons.
+
+`lesson_versions` only gains rows. Approving, correcting, archiving and rolling
+back all add a version. Row-level security lets any login propose version 1 as
+pending. Only the `stock_reviewer` login, created by `scripts/create_reviewer.py`,
+can add anything else. The dashboard uses it only when a review button is pressed
+and keeps `stock_reader` for every query. If `DATABASE_REVIEWER_URL` is missing,
+the tab is read-only.
+
+Before a report, `retrieve()` ranks verified lessons that apply. The score is
+confidence, a 90-day half-life since the lesson was last supported, a small
+company bonus and the number of confirmed mistakes. Usage is not part of the
+score. At most three lessons and 600 characters are used, one per topic, and
+weaker lessons are dropped if the prompt would not fit the context window.
+
+A lesson works in two ways. Its text is sent as untrusted data in the user
+message. Its companion fact, from a fixed list, makes Python add a calculated fact
+such as the margin change. The model still only returns IDs from the allowed list,
+and companion facts cannot replace the lead. With no applicable lesson the prompt,
+evidence and context hash are the same as before lessons existed.
+
+`ai_report_runs.memory` and `report_lessons` record what was used and dropped. The
+context hash includes lesson ids and versions, but not scores.
+
+`make compare-lessons` replays saved evidence with lessons and compares rule
+failures. A drop in a rule that has a companion fact shows that Python now adds the
+fact. It does not show that the model reasons better.
+
+## Live forecasts
+
+`forecasts.py` shares its ridge fit with the backtest. After each price update it
+predicts the next session's open-to-close return from stored closes. The database
+sets `created_at`, and a constraint rejects a forecast made after the 9:30 AM New
+York open. Outcomes are scored once from a price retrieved after the close, and
+the price used is stored because later refreshes can change it. A session that
+never happened is void. Backtests are never written here.
+
+The `learning` job runs evaluation, proposals, scoring and forecasting in turn. One
+step failing does not stop the others, and n8n runs it apart from the data jobs.
 
 ## Phase 4 orchestration boundary
 

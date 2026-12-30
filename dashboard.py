@@ -17,6 +17,7 @@ from sqlalchemy.exc import SQLAlchemyError
 
 from stock_intelligence.analytics import backtest, prices, query, statements
 from stock_intelligence.db import create_database_engine
+from stock_intelligence.learning_view import learning
 
 st.set_page_config(
     page_title="Chipwatch · Market intelligence", layout="wide", initial_sidebar_state="collapsed"
@@ -497,6 +498,7 @@ def main():
                 "Filings",
                 "Daily report",
                 "Research",
+                "Learning",
                 "Activity",
             ],
             default="Overview",
@@ -506,6 +508,9 @@ def main():
     )
     if view == "Compare":
         comparison()
+        return
+    if view == "Learning":
+        learning(database(), SYMBOLS, {"AMD": TEAL, "NVDA": BLUE})
         return
     if view == "Activity":
         st.subheader("Local notifications")

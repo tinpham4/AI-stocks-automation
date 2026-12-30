@@ -46,6 +46,7 @@ n8n is what runs the jobs on a schedule. These are the times, Monday through Fri
 * 6:00 PM: news
 * 6:10 PM: prices
 * 6:20 PM: reports
+* 6:30 PM: learning (checks the reports, proposes lessons, scores forecasts)
 
 My laptop has to be on with `make start` running, or the jobs won't go through.
 
@@ -61,9 +62,22 @@ Python does the math first and writes out the facts, each one with its source. T
 
 If it answers with something that wasn't on the list, the report gets thrown out. The report also has a section for what's missing, so if I don't know why the stock moved, it says that.
 
-Every attempt gets saved, even the failed ones. `make learning` then checks each saved report with fixed Python rules: do the numbers match, was the data fresh, did it brag about growth while margins fell. Anything it finds goes in a table with the evidence. A surprising stock move never counts as a mistake. This is the first part of a learning system, so nothing it finds changes future reports yet.
+Every attempt gets saved, even the failed ones. `make learning` then checks each saved report with fixed Python rules: do the numbers match, was the data fresh, did it brag about growth while margins fell. Anything it finds goes in a table with the evidence. A surprising stock move never counts as a mistake. If the same kind of mistake can be avoided next time, it becomes a proposed lesson.
 
 The model is `qwen2.5:3b`, which is small enough to run on my M2 Mac with 8 GB of memory.
+
+## How it learns
+
+It doesn't retrain the model. It keeps a list of lessons.
+
+1. A mistake turns into a proposed lesson, using text I wrote ahead of time.
+2. I approve, reword or reject it in the Learning tab. Nothing gets used until I approve it, and PostgreSQL blocks the pipeline's login from approving anything.
+3. The next report gets up to three approved lessons that fit. Some also make Python add a missing fact, like how margins changed.
+4. The Learning tab counts how often that mistake showed up before and after.
+
+Every change to a lesson is a new version, so I can always go back. Older lessons slowly count for less.
+
+There's also a small live forecast for the next trading day. It's saved before the market opens, scored after it closes, and compared to just guessing zero. It's an experiment and stays out of the reports.
 
 ## First run numbers
 
@@ -128,7 +142,13 @@ make install
 make workflows
 ```
 
-This starts PostgreSQL and n8n in Docker, creates the tables, and adds the four scheduled jobs to n8n.
+This starts PostgreSQL and n8n in Docker, creates the tables, and adds the five scheduled jobs to n8n.
+
+Then make the separate login the Learning tab uses to save your reviews:
+
+```bash
+make reviewer
+```
 
 ### 4. Start it
 
@@ -156,7 +176,9 @@ Run reports last, since it needs the prices and filings first. You only have to 
 
 ```bash
 make sec-summary      # latest quarter for both companies
-make learning         # check saved reports for mistakes
+make learning         # check reports, propose lessons, score and make forecasts
+make compare-lessons  # replay saved reports with approved lessons, saves nothing
+make reviewer         # create the login that can approve lessons
 make test             # run the tests
 make lint             # check the code
 make verify           # lint, then test on a temporary database
@@ -184,6 +206,10 @@ src/stock_intelligence/
     reports.py            daily report
     evaluation.py         checks saved reports for mistakes
     market_calendar.py    which days the market is open
+    memory.py             lessons: proposing, reviewing, picking
+    comparison.py         reports with and without lessons
+    forecasts.py          live forecasts and scoring
+    learning_view.py      the Learning tab
     jobs.py               runs the jobs n8n asks for
 tests/                    tests
 ```

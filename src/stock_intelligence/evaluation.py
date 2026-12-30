@@ -191,7 +191,7 @@ def interpretation_direction(ctx: Context) -> Result:
 
 def margin_decline_omitted(ctx: Context) -> Result:
     chosen = {ctx.selection.get("lead"), ctx.selection.get("interpretation")}
-    if not chosen & GROWTH:
+    if not chosen & (GROWTH | {"margin_change"}):
         return "report did not highlight growth"
     if len(ctx.quarters) < 2 or "QoQ" not in ctx.quarters[0]:
         return "prior quarter unavailable"
@@ -201,7 +201,8 @@ def margin_decline_omitted(ctx: Context) -> Result:
     if not any(float(now[g]) > 0 for g in ("YoY", "QoQ") if g in now):
         return "revenue did not grow"
     drop = float(before["Net margin"] - now["Net margin"])
-    if drop < MARGIN_DROP or "margin_change" in ctx.facts:
+    shown = ctx.facts.get("margin_change")
+    if drop < MARGIN_DROP or (shown and shown in str(ctx.report.get("financial_performance"))):
         return None
     return Mistake(
         "evidence_gap",
@@ -255,7 +256,8 @@ def newer_results_omitted(ctx: Context) -> Result:
         and "2.02" in f["items"].split(",")
         and f["filing_date"] > quarter["filed"]
     ]
-    if not newer:
+    shown = ctx.facts.get("newer_release")
+    if not newer or (shown and shown in ctx.report.get("missing_information", [])):
         return None
     return Mistake(
         "evidence_gap",
