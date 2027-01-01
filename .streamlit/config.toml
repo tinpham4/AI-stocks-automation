@@ -1,0 +1,19 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#16181d"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f3f1"
+textColor = "#16181d"
+borderColor = "#d9d9d5"
+dataframeBorderColor = "#e6e6e2"
+dataframeHeaderBackgroundColor = "#ffffff"
+font = "'Helvetica Neue', Helvetica, Arial, sans-serif"
+headingFont = "'Helvetica Neue', Helvetica, Arial, sans-serif"
+baseRadius = "2px"
+buttonRadius = "2px"

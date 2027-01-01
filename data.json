@@ -1,0 +1,2326 @@
+{
+ "updated": "2027-01-01",
+ "learning": {
+  "mistakes": 9,
+  "pending": 1,
+  "verified": 0
+ },
+ "companies": {
+  "AMD": {
+   "quarters": [
+    {
+     "start": "2026-06-28",
+     "end": "2026-09-26",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
+     ],
+     "Revenue": 13377000000.0,
+     "filed": "2026-11-04",
+     "Diluted EPS": 1.46,
+     "Gross profit": 7210000000.0,
+     "Net income": 2428000000.0,
+     "Operating income": 2832000000.0,
+     "derived": false,
+     "Cash": 7404000000.0,
+     "Liabilities": null,
+     "Current liabilities": 14486000000.0,
+     "Assets": 94812000000.0,
+     "Current assets": 39471000000.0,
+     "Operating cash flow": 1202000000.0,
+     "period": "Q3 FY2026",
+     "fy": 2026,
+     "q": 3,
+     "Gross margin": 53.898482469911045,
+     "Net margin": 18.15055692606713,
+     "Operating margin": 21.170666068625252,
+     "Current ratio": 2.724768742233881,
+     "YoY": 44.678780012978585,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+     ],
+     "QoQ": 15.95873786407767,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+     ]
+    },
+    {
+     "start": "2026-03-29",
+     "end": "2026-06-27",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+     ],
+     "Revenue": 11536000000.0,
+     "filed": "2026-08-05",
+     "Operating income": 1990000000.0,
+     "Net income": 2297000000.0,
+     "Gross profit": 6203000000.0,
+     "Diluted EPS": 1.38,
+     "derived": false,
+     "Cash": 5086000000.0,
+     "Liabilities": null,
+     "Current liabilities": 12081000000.0,
+     "Assets": 84464000000.0,
+     "Current assets": 31522000000.0,
+     "Operating cash flow": 2366000000.0,
+     "period": "Q2 FY2026",
+     "fy": 2026,
+     "q": 2,
+     "Gross margin": 53.770804438280166,
+     "Net margin": 19.91158113730929,
+     "Operating margin": 17.250346740638,
+     "Current ratio": 2.6092210909692906,
+     "YoY": 50.11060507482108,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ],
+     "QoQ": 12.513410709060762,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+     ]
+    },
+    {
+     "start": "2025-12-28",
+     "end": "2026-03-28",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+     ],
+     "Revenue": 10253000000.0,
+     "filed": "2026-05-06",
+     "Operating income": 1476000000.0,
+     "Net income": 1383000000.0,
+     "Operating cash flow": 2955000000.0,
+     "Gross profit": 5416000000.0,
+     "Diluted EPS": 0.84,
+     "derived": false,
+     "Cash": 5585000000.0,
+     "Liabilities": null,
+     "Current liabilities": 10506000000.0,
+     "Assets": 79642000000.0,
+     "Current assets": 28628000000.0,
+     "period": "Q1 FY2026",
+     "fy": 2026,
+     "q": 1,
+     "Gross margin": 52.82356383497513,
+     "Net margin": 13.488735004388959,
+     "Operating margin": 14.395786599044182,
+     "Current ratio": 2.7249190938511325,
+     "YoY": 37.84619521376714,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ],
+     "QoQ": -0.1655306718597858,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+     ]
+    },
+    {
+     "start": "2025-09-28",
+     "end": "2025-12-27",
+     "filed": "2026-02-04",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+     ],
+     "derived": true,
+     "Gross profit": 5577000000.0,
+     "Revenue": 10270000000.0,
+     "Operating income": 1752000000.0,
+     "Net income": 1511000000.0,
+     "Operating cash flow": 2600000000.0,
+     "Cash": 5539000000.0,
+     "Liabilities": null,
+     "Current liabilities": 9455000000.0,
+     "Assets": 76926000000.0,
+     "Current assets": 26947000000.0,
+     "period": "Q4 FY2025",
+     "fy": 2025,
+     "q": 4,
+     "Gross margin": 54.30379746835443,
+     "Net margin": 14.712755598831547,
+     "Operating margin": 17.05939629990263,
+     "Current ratio": 2.850026441036489,
+     "YoY": 34.108122225124056,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm"
+     ],
+     "QoQ": 11.075059485182782,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+     ]
+    },
+    {
+     "start": "2025-06-29",
+     "end": "2025-09-27",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+     ],
+     "Gross profit": 4780000000.0,
+     "filed": "2025-11-05",
+     "Diluted EPS": 0.75,
+     "Revenue": 9246000000.0,
+     "Operating income": 1270000000.0,
+     "Net income": 1243000000.0,
+     "derived": false,
+     "Cash": 4808000000.0,
+     "Liabilities": null,
+     "Current liabilities": 11700000000.0,
+     "Assets": 76891000000.0,
+     "Current assets": 27000000000.0,
+     "Operating cash flow": 2159000000.0,
+     "period": "Q3 FY2025",
+     "fy": 2025,
+     "q": 3,
+     "Gross margin": 51.69803158122431,
+     "Net margin": 13.44365130867402,
+     "Operating margin": 13.73566947869349,
+     "Current ratio": 2.3076923076923075,
+     "YoY": 35.5917289925209,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm"
+     ],
+     "QoQ": 20.312296681847755,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ]
+    },
+    {
+     "start": "2025-03-30",
+     "end": "2025-06-28",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ],
+     "Net income": 872000000.0,
+     "filed": "2025-08-06",
+     "Operating income": -134000000.0,
+     "Revenue": 7685000000.0,
+     "Diluted EPS": 0.54,
+     "Gross profit": 3059000000.0,
+     "derived": false,
+     "Cash": 4442000000.0,
+     "Liabilities": null,
+     "Current liabilities": 9843000000.0,
+     "Assets": 74820000000.0,
+     "Current assets": 24519000000.0,
+     "Operating cash flow": 2011000000.0,
+     "period": "Q2 FY2025",
+     "fy": 2025,
+     "q": 2,
+     "Gross margin": 39.80481457384515,
+     "Net margin": 11.346779440468445,
+     "Operating margin": -1.7436564736499676,
+     "Current ratio": 2.491008838768668,
+     "YoY": 31.70522707797772,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ],
+     "QoQ": 3.3207851573003495,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ]
+    },
+    {
+     "start": "2024-12-29",
+     "end": "2025-03-29",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+     ],
+     "Gross profit": 3736000000.0,
+     "filed": "2025-05-07",
+     "Revenue": 7438000000.0,
+     "Operating income": 806000000.0,
+     "Net income": 709000000.0,
+     "Operating cash flow": 939000000.0,
+     "Diluted EPS": 0.44,
+     "derived": false,
+     "Cash": 6049000000.0,
+     "Liabilities": null,
+     "Current liabilities": 7703000000.0,
+     "Assets": 71550000000.0,
+     "Current assets": 21595000000.0,
+     "period": "Q1 FY2025",
+     "fy": 2025,
+     "q": 1,
+     "Gross margin": 50.228556063457916,
+     "Net margin": 9.532132293627319,
+     "Operating margin": 10.836246302769561,
+     "Current ratio": 2.8034532000519277,
+     "YoY": 35.903526402338755,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ],
+     "QoQ": -2.8728127448419953,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm"
+     ]
+    },
+    {
+     "start": "2024-09-29",
+     "end": "2024-12-28",
+     "filed": "2025-02-05",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm"
+     ],
+     "derived": true,
+     "Gross profit": 3882000000.0,
+     "Revenue": 7658000000.0,
+     "Operating income": 871000000.0,
+     "Net income": 482000000.0,
+     "Operating cash flow": 1299000000.0,
+     "Cash": 3787000000.0,
+     "Liabilities": null,
+     "Current liabilities": 7281000000.0,
+     "Assets": 69226000000.0,
+     "Current assets": 19049000000.0,
+     "period": "Q4 FY2024",
+     "fy": 2024,
+     "q": 4,
+     "Gross margin": 50.69208670671193,
+     "Net margin": 6.294071559153826,
+     "Operating margin": 11.373726821624444,
+     "Current ratio": 2.6162615025408598,
+     "YoY": 24.156939040207522,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm"
+     ],
+     "QoQ": 12.303856870508872,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm"
+     ]
+    },
+    {
+     "start": "2024-06-30",
+     "end": "2024-09-28",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm"
+     ],
+     "Revenue": 6819000000.0,
+     "filed": "2024-10-30",
+     "Operating income": 724000000.0,
+     "Net income": 771000000.0,
+     "Gross profit": 3419000000.0,
+     "Diluted EPS": 0.47,
+     "derived": false,
+     "Cash": 3897000000.0,
+     "Liabilities": null,
+     "Current liabilities": 7500000000.0,
+     "Assets": 69636000000.0,
+     "Current assets": 18735000000.0,
+     "Operating cash flow": 628000000.0,
+     "period": "Q3 FY2024",
+     "fy": 2024,
+     "q": 3,
+     "Gross margin": 50.139316615339496,
+     "Net margin": 11.306643202815662,
+     "Operating margin": 10.61739257955712,
+     "Current ratio": 2.498,
+     "YoY": 17.56896551724138,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm"
+     ],
+     "QoQ": 16.86375321336761,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ]
+    },
+    {
+     "start": "2024-03-31",
+     "end": "2024-06-29",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ],
+     "Gross profit": 2864000000.0,
+     "filed": "2024-07-31",
+     "Diluted EPS": 0.16,
+     "Revenue": 5835000000.0,
+     "Operating income": 269000000.0,
+     "Net income": 265000000.0,
+     "derived": false,
+     "Cash": 4113000000.0,
+     "Liabilities": null,
+     "Current liabilities": 6195000000.0,
+     "Assets": 67886000000.0,
+     "Current assets": 17465000000.0,
+     "Operating cash flow": 593000000.0,
+     "period": "Q2 FY2024",
+     "fy": 2024,
+     "q": 2,
+     "Gross margin": 49.08311910882605,
+     "Net margin": 4.541559554413025,
+     "Operating margin": 4.610111396743788,
+     "Current ratio": 2.8192090395480225,
+     "YoY": 8.88225415189401,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+     ],
+     "QoQ": 6.614288324502101,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ]
+    },
+    {
+     "start": "2023-12-31",
+     "end": "2024-03-30",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+     ],
+     "Gross profit": 2560000000.0,
+     "filed": "2024-05-01",
+     "Diluted EPS": 0.07,
+     "Revenue": 5473000000.0,
+     "Operating income": 36000000.0,
+     "Net income": 123000000.0,
+     "Operating cash flow": 521000000.0,
+     "derived": false,
+     "Cash": 4190000000.0,
+     "Liabilities": null,
+     "Current liabilities": 6474000000.0,
+     "Assets": 67895000000.0,
+     "Current assets": 17084000000.0,
+     "period": "Q1 FY2024",
+     "fy": 2024,
+     "q": 1,
+     "Gross margin": 46.77507765393751,
+     "Net margin": 2.2473963091540288,
+     "Operating margin": 0.6577745295084962,
+     "Current ratio": 2.638863144887241,
+     "YoY": 2.2417336073229963,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+     ],
+     "QoQ": -11.267833981841765,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm"
+     ]
+    },
+    {
+     "start": "2023-10-01",
+     "end": "2023-12-30",
+     "filed": "2024-01-31",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm"
+     ],
+     "derived": true,
+     "Gross profit": 2911000000.0,
+     "Revenue": 6168000000.0,
+     "Operating income": 342000000.0,
+     "Net income": 667000000.0,
+     "Operating cash flow": 381000000.0,
+     "Cash": 3933000000.0,
+     "Liabilities": null,
+     "Current liabilities": 6689000000.0,
+     "Assets": 67885000000.0,
+     "Current assets": 16768000000.0,
+     "period": "Q4 FY2023",
+     "fy": 2023,
+     "q": 4,
+     "Gross margin": 47.19520103761349,
+     "Net margin": 10.813878080415046,
+     "Operating margin": 5.544747081712062,
+     "Current ratio": 2.506802212587831,
+     "YoY": 10.162529023039829,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248822000170/amd-20220924.htm"
+     ],
+     "QoQ": 6.344827586206897,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm"
+     ]
+    }
+   ],
+   "report": {
+    "report_date": "2026-12-29",
+    "model": "qwen2.5:3b",
+    "summary": "Revenue changed +15.96% quarter over quarter [1] [2] [5].",
+    "interpretation": "Revenue growth quarter over quarter points to an expanding sales base.",
+    "financial_performance": "Q3 FY2026 revenue was $13,377 million for 2026-06-28 through 2026-09-26 (reported) [1] [2]. Revenue changed +44.68% year over year [1] [2] [3] [4]. Revenue changed +15.96% quarter over quarter [1] [2] [5]. GAAP net margin was 18.15% [1] [2].",
+    "news": [],
+    "missing_information": [
+     "Upcoming events have not been verified.",
+     "No recent headlines in the past two weeks."
+    ],
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+     "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+    ]
+   },
+   "news": [
+    {
+     "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE\u2019s Genesis Mission",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "AMD Completes Acquisition of World Labs",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "AMD EPYC Expands Its Leadership at the Foundation of AI",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "AMD Reports Third Quarter 2026 Financial Results",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "AMD and Meta Advance Strategic Partnership to Power Meta\u2019s Superintelligence Infrastructure",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+     "date": "2026-10-12"
+    },
+    {
+     "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+     "date": "2026-10-06"
+    }
+   ],
+   "documents": [
+    {
+     "kind": "Earnings release",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+     "date": "2026-11-03"
+    },
+    {
+     "kind": "Financial tables",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_7a28ece8d4752e7a3ab04995dd68d020/amd/db/841/9247/financial_tables_xlsx/Q3_2026_GAAP_and_Non-GAAP_Earnings_Tables.xlsx",
+     "date": "2026-11-03"
+    },
+    {
+     "kind": "Presentation",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_7a28ece8d4752e7a3ab04995dd68d020/amd/db/841/9247/presentation/AMD_Q3_2026_Earnings_Slides_FINAL.pdf",
+     "date": "2026-11-03"
+    },
+    {
+     "kind": "Transcript",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_7a28ece8d4752e7a3ab04995dd68d020/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf",
+     "date": "2026-11-03"
+    }
+   ],
+   "filings": [
+    {
+     "date": "2026-12-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+    },
+    {
+     "date": "2026-11-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm"
+    },
+    {
+     "date": "2026-11-16",
+     "form": "8-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+    },
+    {
+     "date": "2026-11-04",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    },
+    {
+     "date": "2026-11-03",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+    },
+    {
+     "date": "2026-09-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+    },
+    {
+     "date": "2026-08-19",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000163/amd-20260817.htm"
+    },
+    {
+     "date": "2026-08-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm"
+    },
+    {
+     "date": "2026-08-05",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
+    },
+    {
+     "date": "2026-08-04",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amd-20260804.htm"
+    },
+    {
+     "date": "2026-07-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm"
+    },
+    {
+     "date": "2026-05-15",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526226746/d118163d8k.htm"
+    },
+    {
+     "date": "2026-05-06",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+    },
+    {
+     "date": "2026-05-05",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/amd-20260505.htm"
+    },
+    {
+     "date": "2026-02-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm"
+    },
+    {
+     "date": "2026-02-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm"
+    },
+    {
+     "date": "2026-02-04",
+     "form": "10-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm"
+    },
+    {
+     "date": "2026-02-04",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    {
+     "date": "2026-02-03",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/amd-20260203.htm"
+    },
+    {
+     "date": "2026-01-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000002/amd-20260116.htm"
+    },
+    {
+     "date": "2025-12-15",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000182/amd-20251212.htm"
+    },
+    {
+     "date": "2025-11-05",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+    },
+    {
+     "date": "2025-11-04",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/amd-20251104.htm"
+    },
+    {
+     "date": "2025-10-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525250803/d917887d8k.htm"
+    },
+    {
+     "date": "2025-10-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm"
+    },
+    {
+     "date": "2025-08-25",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000147/amd-20250822.htm"
+    },
+    {
+     "date": "2025-08-06",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+    },
+    {
+     "date": "2025-08-05",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/amd-20250805.htm"
+    },
+    {
+     "date": "2025-07-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm"
+    },
+    {
+     "date": "2025-06-03",
+     "form": "8-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000089/amd-20250514.htm"
+    },
+    {
+     "date": "2025-05-19",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525122121/d831221d8k.htm"
+    },
+    {
+     "date": "2025-05-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000064/amd-20250514.htm"
+    },
+    {
+     "date": "2025-05-07",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm"
+    },
+    {
+     "date": "2025-05-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/amd-20250506.htm"
+    },
+    {
+     "date": "2025-04-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm"
+    },
+    {
+     "date": "2025-03-31",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962d8k.htm"
+    },
+    {
+     "date": "2025-03-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525061366/d914634d8k.htm"
+    },
+    {
+     "date": "2025-03-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525052173/d925853d8k.htm"
+    },
+    {
+     "date": "2025-02-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000026/amd-20250218.htm"
+    },
+    {
+     "date": "2025-02-05",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+    },
+    {
+     "date": "2025-02-04",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/amd-20250204.htm"
+    },
+    {
+     "date": "2024-11-18",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000172/amd-20241113.htm"
+    },
+    {
+     "date": "2024-10-30",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm"
+    },
+    {
+     "date": "2024-10-29",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/amd-20241029.htm"
+    },
+    {
+     "date": "2024-08-19",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312524202457/d808469d8k.htm"
+    },
+    {
+     "date": "2024-07-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm"
+    },
+    {
+     "date": "2024-07-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/amd-20240730.htm"
+    },
+    {
+     "date": "2024-07-22",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000115/amd-20240720.htm"
+    },
+    {
+     "date": "2024-07-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm"
+    },
+    {
+     "date": "2024-05-13",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000076/amd-20240508.htm"
+    },
+    {
+     "date": "2024-05-01",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+    },
+    {
+     "date": "2024-04-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/amd-20240430.htm"
+    },
+    {
+     "date": "2024-02-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828024005593/amd-20240213.htm"
+    },
+    {
+     "date": "2024-01-31",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+    },
+    {
+     "date": "2024-01-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/amd-20240130.htm"
+    },
+    {
+     "date": "2023-11-01",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm"
+    },
+    {
+     "date": "2023-10-31",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000192/amd-20231031.htm"
+    },
+    {
+     "date": "2023-08-02",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm"
+    },
+    {
+     "date": "2023-08-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000135/amd-20230801.htm"
+    },
+    {
+     "date": "2023-07-10",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000123/amd-20230705.htm"
+    },
+    {
+     "date": "2023-05-23",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312523151810/d456357d8k.htm"
+    },
+    {
+     "date": "2023-05-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+    },
+    {
+     "date": "2023-05-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000074/amd-20230502.htm"
+    },
+    {
+     "date": "2023-02-27",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+    },
+    {
+     "date": "2023-02-21",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000040/amd-20230214.htm"
+    },
+    {
+     "date": "2023-02-21",
+     "form": "8-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000042/amd-20230108.htm"
+    },
+    {
+     "date": "2023-01-31",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000007/amd-20230131.htm"
+    },
+    {
+     "date": "2023-01-11",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000003/amd-20230108.htm"
+    },
+    {
+     "date": "2022-11-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000176/amd-20221116.htm"
+    },
+    {
+     "date": "2022-11-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000172/amd-20221103.htm"
+    },
+    {
+     "date": "2022-11-02",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000170/amd-20220924.htm"
+    },
+    {
+     "date": "2022-11-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000168/amd-20221101.htm"
+    },
+    {
+     "date": "2022-10-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000163/amd-20221006.htm"
+    },
+    {
+     "date": "2022-08-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm"
+    },
+    {
+     "date": "2022-08-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000120/amd-20220802.htm"
+    },
+    {
+     "date": "2022-06-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000112/amd-20220623.htm"
+    },
+    {
+     "date": "2022-06-09",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522171108/d367525d8k.htm"
+    },
+    {
+     "date": "2022-06-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522170212/d257623d8k.htm"
+    },
+    {
+     "date": "2022-06-06",
+     "form": "8-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522167938/d319334d8ka.htm"
+    },
+    {
+     "date": "2022-05-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522156161/d354894d8k.htm"
+    },
+    {
+     "date": "2022-05-04",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000078/amd-20220326.htm"
+    },
+    {
+     "date": "2022-05-03",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000074/amd-20220429.htm"
+    },
+    {
+     "date": "2022-04-27",
+     "form": "8-K/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522123652/d354388d8ka.htm"
+    },
+    {
+     "date": "2022-02-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000054/amd-20220222.htm"
+    },
+    {
+     "date": "2022-02-14",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000031/amd-20220214.htm"
+    },
+    {
+     "date": "2022-02-10",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000026/amd-20220209.htm"
+    },
+    {
+     "date": "2022-02-03",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm"
+    },
+    {
+     "date": "2022-02-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000014/amd-20220201.htm"
+    },
+    {
+     "date": "2022-01-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000009/amd-20220127.htm"
+    },
+    {
+     "date": "2021-12-23",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000205/amd-20211223.htm"
+    },
+    {
+     "date": "2021-10-27",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000178/amd-20210925.htm"
+    },
+    {
+     "date": "2021-10-26",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000176/amd-20211026.htm"
+    },
+    {
+     "date": "2021-07-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000116/amd-20210626.htm"
+    },
+    {
+     "date": "2021-07-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000114/amd-20210727.htm"
+    },
+    {
+     "date": "2021-06-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000107/amd-20210629.htm"
+    },
+    {
+     "date": "2021-06-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000103/amd-20210621.htm"
+    },
+    {
+     "date": "2021-05-21",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312521169293/d120619d8k.htm"
+    },
+    {
+     "date": "2021-05-13",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000068/amd-20210513.htm"
+    },
+    {
+     "date": "2021-04-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000056/amd-20210327.htm"
+    },
+    {
+     "date": "2021-04-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000054/amd-20210427.htm"
+    },
+    {
+     "date": "2021-04-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000046/amd-20210407.htm"
+    },
+    {
+     "date": "2021-03-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312521073262/d89766d8k.htm"
+    },
+    {
+     "date": "2021-02-22",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000033/amd-20210216.htm"
+    },
+    {
+     "date": "2021-01-29",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/amd-20201226.htm"
+    },
+    {
+     "date": "2021-01-26",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000009/amd-20210126.htm"
+    },
+    {
+     "date": "2021-01-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000005/amd-20210111.htm"
+    },
+    {
+     "date": "2021-01-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000002/amd-20201231.htm"
+    },
+    {
+     "date": "2020-10-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000164/amd-20200926.htm"
+    },
+    {
+     "date": "2020-10-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312520277468/d67182d8k.htm"
+    },
+    {
+     "date": "2020-10-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000161/amd-20201027.htm"
+    },
+    {
+     "date": "2020-10-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312520278572/d40046d8k.htm"
+    },
+    {
+     "date": "2020-08-11",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000110/amd-20200806.htm"
+    },
+    {
+     "date": "2020-07-29",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000103/amd-20200627.htm"
+    },
+    {
+     "date": "2020-07-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000101/amd-20200728.htm"
+    },
+    {
+     "date": "2020-05-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000068/a8-kxannualmeeting2020.htm"
+    },
+    {
+     "date": "2020-04-29",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000051/amdq1fy2010q.htm"
+    },
+    {
+     "date": "2020-04-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000048/a2020q1earnings8-k.htm"
+    },
+    {
+     "date": "2020-03-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000034/a8kamendmenttobylaws36.htm"
+    },
+    {
+     "date": "2020-02-18",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000019/amd8k-kneoeip2x11x2020.htm"
+    },
+    {
+     "date": "2020-02-04",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000008/amdform10-kfy2019.htm"
+    },
+    {
+     "date": "2020-01-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000006/a20200128q419earnings8.htm"
+    },
+    {
+     "date": "2019-12-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000186/appointmentofnewdirect.htm"
+    },
+    {
+     "date": "2019-12-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000178/amdform8kequitysales11.htm"
+    },
+    {
+     "date": "2019-11-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000165/amdform8kequitysales11.htm"
+    },
+    {
+     "date": "2019-10-30",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000159/amd0928201910q.htm"
+    },
+    {
+     "date": "2019-10-29",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000157/a20191029q319earnings8.htm"
+    },
+    {
+     "date": "2019-09-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000144/amdform8kequitysalesse.htm"
+    },
+    {
+     "date": "2019-08-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000113/amdform8k08082019.htm"
+    },
+    {
+     "date": "2019-07-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000104/amd0629201910q.htm"
+    },
+    {
+     "date": "2019-07-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000102/a20190730q219earnings8-k.htm"
+    },
+    {
+     "date": "2019-06-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000096/a8-kneosalariesandlti2019.htm"
+    },
+    {
+     "date": "2019-06-10",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000088/form8-kcreditfacility060719.htm"
+    },
+    {
+     "date": "2019-05-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000059/amd2019annualmeeting8-k515.htm"
+    },
+    {
+     "date": "2019-05-01",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000045/amd0330201910q.htm"
+    },
+    {
+     "date": "2019-04-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000043/a20190430q119earnings8-k.htm"
+    },
+    {
+     "date": "2019-02-22",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000022/form8-kneoeipandsalaries21.htm"
+    },
+    {
+     "date": "2019-02-14",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000018/a201902form8-kwarrantshare.htm"
+    },
+    {
+     "date": "2019-02-08",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000011/amd-12292018x10k.htm"
+    },
+    {
+     "date": "2019-01-29",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000004/a20190129q418earnings8-k.htm"
+    },
+    {
+     "date": "2018-10-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000189/amd0929201810q.htm"
+    },
+    {
+     "date": "2018-10-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000186/a20181024q318earnings8-k.htm"
+    },
+    {
+     "date": "2018-08-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000166/amd_form8-svp82718.htm"
+    },
+    {
+     "date": "2018-08-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000130/amd_form8-kneolti2018.htm"
+    },
+    {
+     "date": "2018-08-02",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000128/amd0630201810q.htm"
+    },
+    {
+     "date": "2018-07-25",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000124/a20180725q218earnings8-k.htm"
+    },
+    {
+     "date": "2018-07-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000112/form8-kneosalaries2018forf.htm"
+    },
+    {
+     "date": "2018-05-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000086/amd2018annualmeeting8-k.htm"
+    },
+    {
+     "date": "2018-05-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000068/amd0331201810q.htm"
+    },
+    {
+     "date": "2018-04-25",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000058/a20180425q118earnings8-k.htm"
+    }
+   ]
+  },
+  "NVDA": {
+   "quarters": [
+    {
+     "start": "2026-07-27",
+     "end": "2026-10-25",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+     ],
+     "Net income": 65287000000.0,
+     "filed": "2026-12-09",
+     "Revenue": 115844000000.0,
+     "Diluted EPS": 2.7,
+     "Gross profit": 86676000000.0,
+     "Operating income": 77520000000.0,
+     "derived": false,
+     "Cash": 29089000000.0,
+     "Liabilities": 105522000000.0,
+     "Current liabilities": 54361000000.0,
+     "Assets": 372188000000.0,
+     "Current assets": 221994000000.0,
+     "Operating cash flow": 48254000000.0,
+     "period": "Q3 FY2027",
+     "fy": 2027,
+     "q": 3,
+     "Gross margin": 74.8213114188046,
+     "Net margin": 56.35768792514071,
+     "Operating margin": 66.91757881288629,
+     "Current ratio": 4.0836997111900075,
+     "YoY": 103.21369680384521,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+     ],
+     "QoQ": 20.393677055944128,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+     ]
+    },
+    {
+     "start": "2026-04-27",
+     "end": "2026-07-26",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+     ],
+     "Revenue": 96221000000.0,
+     "filed": "2026-08-26",
+     "Operating income": 63734000000.0,
+     "Net income": 59688000000.0,
+     "Gross profit": 72142000000.0,
+     "Diluted EPS": 2.46,
+     "derived": false,
+     "Cash": 22443000000.0,
+     "Liabilities": 91288000000.0,
+     "Current liabilities": 43019000000.0,
+     "Assets": 320272000000.0,
+     "Current assets": 197412000000.0,
+     "Operating cash flow": 24077000000.0,
+     "period": "Q2 FY2027",
+     "fy": 2027,
+     "q": 2,
+     "Gross margin": 74.97531723844067,
+     "Net margin": 62.03219671381507,
+     "Operating margin": 66.23710000935347,
+     "Current ratio": 4.588949069016016,
+     "YoY": 105.85114348672529,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ],
+     "QoQ": 17.896220057587453,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+     ]
+    },
+    {
+     "start": "2026-01-26",
+     "end": "2026-04-26",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+     ],
+     "Revenue": 81615000000.0,
+     "filed": "2026-05-20",
+     "Operating income": 53536000000.0,
+     "Net income": 58321000000.0,
+     "Operating cash flow": 50344000000.0,
+     "Gross profit": 61157000000.0,
+     "Diluted EPS": 2.39,
+     "derived": false,
+     "Cash": 13237000000.0,
+     "Liabilities": 64000000000.0,
+     "Current liabilities": 43884000000.0,
+     "Assets": 259474000000.0,
+     "Current assets": 150995000000.0,
+     "period": "Q1 FY2027",
+     "fy": 2027,
+     "q": 1,
+     "Gross margin": 74.9335293757275,
+     "Net margin": 71.45867793910433,
+     "Operating margin": 65.59578508852539,
+     "Current ratio": 3.440775681341719,
+     "YoY": 85.22763378875221,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ],
+     "QoQ": 19.79831784754943,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+     ]
+    },
+    {
+     "start": "2025-10-27",
+     "end": "2026-01-25",
+     "filed": "2026-02-25",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+     ],
+     "derived": true,
+     "Gross profit": 51093000000.0,
+     "Revenue": 68127000000.0,
+     "Operating income": 44299000000.0,
+     "Net income": 42960000000.0,
+     "Operating cash flow": 36188000000.0,
+     "Cash": 10605000000.0,
+     "Liabilities": 49510000000.0,
+     "Current liabilities": 32163000000.0,
+     "Assets": 206803000000.0,
+     "Current assets": 125605000000.0,
+     "period": "Q4 FY2026",
+     "fy": 2026,
+     "q": 4,
+     "Gross margin": 74.99669734466511,
+     "Net margin": 63.0586991941521,
+     "Operating margin": 65.02414608011507,
+     "Current ratio": 3.905263812455306,
+     "YoY": 73.21451272533116,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm"
+     ],
+     "QoQ": 19.50847279233765,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+     ]
+    },
+    {
+     "start": "2025-07-28",
+     "end": "2025-10-26",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+     ],
+     "Gross profit": 41849000000.0,
+     "filed": "2025-11-19",
+     "Revenue": 57006000000.0,
+     "Operating income": 36010000000.0,
+     "Net income": 31910000000.0,
+     "Diluted EPS": 1.3,
+     "derived": false,
+     "Cash": 11486000000.0,
+     "Liabilities": 42251000000.0,
+     "Current liabilities": 26075000000.0,
+     "Assets": 161148000000.0,
+     "Current assets": 116492000000.0,
+     "Operating cash flow": 23751000000.0,
+     "period": "Q3 FY2026",
+     "fy": 2026,
+     "q": 3,
+     "Gross margin": 73.41157071185489,
+     "Net margin": 55.976563870469775,
+     "Operating margin": 63.168789250254356,
+     "Current ratio": 4.467574304889741,
+     "YoY": 62.4935864545921,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+     ],
+     "QoQ": 21.95622874013221,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ]
+    },
+    {
+     "start": "2025-04-28",
+     "end": "2025-07-27",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ],
+     "Revenue": 46743000000.0,
+     "filed": "2025-08-27",
+     "Operating income": 28440000000.0,
+     "Net income": 26422000000.0,
+     "Diluted EPS": 1.08,
+     "Gross profit": 33853000000.0,
+     "derived": false,
+     "Cash": 11639000000.0,
+     "Liabilities": 40609000000.0,
+     "Current liabilities": 24257000000.0,
+     "Assets": 140740000000.0,
+     "Current assets": 102219000000.0,
+     "Operating cash flow": 15365000000.0,
+     "period": "Q2 FY2026",
+     "fy": 2026,
+     "q": 2,
+     "Gross margin": 72.4236784117408,
+     "Net margin": 56.52611086151937,
+     "Operating margin": 60.84333483088377,
+     "Current ratio": 4.2140000824504265,
+     "YoY": 55.60252996005326,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ],
+     "QoQ": 6.084608052289955,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ]
+    },
+    {
+     "start": "2025-01-27",
+     "end": "2025-04-27",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+     ],
+     "Gross profit": 26668000000.0,
+     "filed": "2025-05-28",
+     "Diluted EPS": 0.76,
+     "Revenue": 44062000000.0,
+     "Operating income": 21638000000.0,
+     "Net income": 18775000000.0,
+     "Operating cash flow": 27414000000.0,
+     "derived": false,
+     "Cash": 15234000000.0,
+     "Liabilities": 41411000000.0,
+     "Current liabilities": 26542000000.0,
+     "Assets": 125254000000.0,
+     "Current assets": 89935000000.0,
+     "period": "Q1 FY2026",
+     "fy": 2026,
+     "q": 1,
+     "Gross margin": 60.52380736235305,
+     "Net margin": 42.61041260042667,
+     "Operating margin": 49.10807498524806,
+     "Current ratio": 3.3884032853590536,
+     "YoY": 69.18292121025956,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ],
+     "QoQ": 12.028679667437899,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm"
+     ]
+    },
+    {
+     "start": "2024-10-28",
+     "end": "2025-01-26",
+     "filed": "2025-02-26",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm"
+     ],
+     "derived": true,
+     "Gross profit": 28723000000.0,
+     "Revenue": 39331000000.0,
+     "Operating income": 24034000000.0,
+     "Net income": 22091000000.0,
+     "Operating cash flow": 16629000000.0,
+     "Cash": 8589000000.0,
+     "Liabilities": 32274000000.0,
+     "Current liabilities": 18047000000.0,
+     "Assets": 111601000000.0,
+     "Current assets": 80126000000.0,
+     "period": "Q4 FY2025",
+     "fy": 2025,
+     "q": 4,
+     "Gross margin": 73.02890849457171,
+     "Net margin": 56.16689125626097,
+     "Operating margin": 61.10701482291322,
+     "Current ratio": 4.439851498864077,
+     "YoY": 77.9441704745962,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm"
+     ],
+     "QoQ": 12.111624194743744,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+     ]
+    },
+    {
+     "start": "2024-07-29",
+     "end": "2024-10-27",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+     ],
+     "Revenue": 35082000000.0,
+     "filed": "2024-11-20",
+     "Operating income": 21869000000.0,
+     "Net income": 19309000000.0,
+     "Gross profit": 26156000000.0,
+     "Diluted EPS": 0.78,
+     "derived": false,
+     "Cash": 9107000000.0,
+     "Liabilities": 30114000000.0,
+     "Current liabilities": 16479000000.0,
+     "Assets": 96013000000.0,
+     "Current assets": 67640000000.0,
+     "Operating cash flow": 17627000000.0,
+     "period": "Q3 FY2025",
+     "fy": 2025,
+     "q": 3,
+     "Gross margin": 74.55675275069837,
+     "Net margin": 55.0396214582977,
+     "Operating margin": 62.33681090017673,
+     "Current ratio": 4.104617998664968,
+     "YoY": 93.6092715231788,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm"
+     ],
+     "QoQ": 16.784287616511318,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ]
+    },
+    {
+     "start": "2024-04-29",
+     "end": "2024-07-28",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ],
+     "Revenue": 30040000000.0,
+     "filed": "2024-08-28",
+     "Operating income": 18642000000.0,
+     "Net income": 16599000000.0,
+     "Gross profit": 22574000000.0,
+     "Diluted EPS": 0.67,
+     "derived": false,
+     "Cash": 8563000000.0,
+     "Liabilities": 27070000000.0,
+     "Current liabilities": 13969000000.0,
+     "Assets": 85227000000.0,
+     "Current assets": 59633000000.0,
+     "Operating cash flow": 14488000000.0,
+     "period": "Q2 FY2025",
+     "fy": 2025,
+     "q": 2,
+     "Gross margin": 75.14647137150466,
+     "Net margin": 55.25632490013316,
+     "Operating margin": 62.05725699067909,
+     "Current ratio": 4.268952680936359,
+     "YoY": 122.40319834160066,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000093/nvda-20230430.htm"
+     ],
+     "QoQ": 15.343265243434189,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ]
+    },
+    {
+     "start": "2024-01-29",
+     "end": "2024-04-28",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+     ],
+     "Revenue": 26044000000.0,
+     "filed": "2024-05-29",
+     "Operating income": 16909000000.0,
+     "Net income": 14881000000.0,
+     "Operating cash flow": 15345000000.0,
+     "Gross profit": 20406000000.0,
+     "Diluted EPS": 5.98,
+     "derived": false,
+     "Cash": 7587000000.0,
+     "Liabilities": 27930000000.0,
+     "Current liabilities": 15223000000.0,
+     "Assets": 77072000000.0,
+     "Current assets": 53729000000.0,
+     "period": "Q1 FY2025",
+     "fy": 2025,
+     "q": 1,
+     "Gross margin": 78.35201965903855,
+     "Net margin": 57.137920442328365,
+     "Operating margin": 64.92474274305022,
+     "Current ratio": 3.529461998292058,
+     "YoY": 262.1245828698554,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000093/nvda-20230430.htm"
+     ],
+     "QoQ": 17.830158801972583,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm"
+     ]
+    },
+    {
+     "start": "2023-10-30",
+     "end": "2024-01-28",
+     "filed": "2024-02-21",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm"
+     ],
+     "derived": true,
+     "Gross profit": 16791000000.0,
+     "Revenue": 22103000000.0,
+     "Operating income": 13614000000.0,
+     "Net income": 12285000000.0,
+     "Operating cash flow": 11499000000.0,
+     "Cash": 7280000000.0,
+     "Liabilities": 22750000000.0,
+     "Current liabilities": 10631000000.0,
+     "Assets": 65728000000.0,
+     "Current assets": 44345000000.0,
+     "period": "Q4 FY2024",
+     "fy": 2024,
+     "q": 4,
+     "Gross margin": 75.9670632945754,
+     "Net margin": 55.58069040401755,
+     "Operating margin": 61.59344885309687,
+     "Current ratio": 4.171291505973097,
+     "YoY": 265.2784663691952,
+     "YoY_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/nvda-20221030.htm"
+     ],
+     "QoQ": 21.981236203090507,
+     "QoQ_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm"
+     ]
+    }
+   ],
+   "report": {
+    "report_date": "2026-12-29",
+    "model": "qwen2.5:3b",
+    "summary": "Revenue changed +103.21% year over year [1] [2] [3] [4].",
+    "interpretation": "Revenue growth year over year points to an expanding sales base.",
+    "financial_performance": "Q3 FY2027 revenue was $115,844 million for 2026-07-27 through 2026-10-25 (reported) [1] [2]. Revenue changed +103.21% year over year [1] [2] [3] [4]. Revenue changed +20.39% quarter over quarter [1] [2] [5]. GAAP net margin was 56.36% [1] [2].",
+    "news": [],
+    "missing_information": [
+     "Upcoming events have not been verified.",
+     "No recent headlines in the past two weeks."
+    ],
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+    ]
+   },
+   "news": [
+    {
+     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+     "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+     "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
+     "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+     "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+     "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+     "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+     "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Factories Are Being Built at Home, and Headed to Orbit",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+     "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+     "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+     "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+     "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+     "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+     "date": "2026-12-01"
+    }
+   ],
+   "documents": [
+    {
+     "kind": "CFO commentary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "date": "2026-11-17"
+    },
+    {
+     "kind": "Earnings release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+     "date": "2026-11-17"
+    },
+    {
+     "kind": "Presentation",
+     "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf",
+     "date": "2026-11-17"
+    },
+    {
+     "kind": "Supplemental financials",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
+     "date": "2026-11-17"
+    },
+    {
+     "kind": "Transcript",
+     "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+     "date": "2026-11-17"
+    }
+   ],
+   "filings": [
+    {
+     "date": "2026-12-09",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    },
+    {
+     "date": "2026-11-23",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    },
+    {
+     "date": "2026-11-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+    },
+    {
+     "date": "2026-11-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+    },
+    {
+     "date": "2026-09-03",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+     "date": "2026-08-26",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
+    },
+    {
+     "date": "2026-08-26",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    },
+    {
+     "date": "2026-08-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
+    },
+    {
+     "date": "2026-07-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
+    },
+    {
+     "date": "2026-06-30",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm"
+    },
+    {
+     "date": "2026-06-18",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm"
+    },
+    {
+     "date": "2026-05-20",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+    },
+    {
+     "date": "2026-05-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/nvda-20260520.htm"
+    },
+    {
+     "date": "2026-05-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000028/nvda-20260507.htm"
+    },
+    {
+     "date": "2026-04-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000026/nvda-20260424.htm"
+    },
+    {
+     "date": "2026-03-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000024/nvda-20260302.htm"
+    },
+    {
+     "date": "2026-02-25",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/nvda-20260225.htm"
+    },
+    {
+     "date": "2026-02-25",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    },
+    {
+     "date": "2026-01-23",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000003/nvda-20260120.htm"
+    },
+    {
+     "date": "2025-11-19",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+    },
+    {
+     "date": "2025-11-19",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/nvda-20251119.htm"
+    },
+    {
+     "date": "2025-08-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/nvda-20250827.htm"
+    },
+    {
+     "date": "2025-08-27",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+    },
+    {
+     "date": "2025-08-05",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000197/nvda-20250731.htm"
+    },
+    {
+     "date": "2025-07-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000179/nvda-20250625.htm"
+    },
+    {
+     "date": "2025-05-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000115/nvda-20250528.htm"
+    },
+    {
+     "date": "2025-05-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+    },
+    {
+     "date": "2025-04-15",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm"
+    },
+    {
+     "date": "2025-03-07",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000039/nvda-20250303.htm"
+    },
+    {
+     "date": "2025-02-26",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+    },
+    {
+     "date": "2025-02-26",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/nvda-20250226.htm"
+    },
+    {
+     "date": "2025-01-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000007/nvda-20250113.htm"
+    },
+    {
+     "date": "2024-11-20",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000315/nvda-20241120.htm"
+    },
+    {
+     "date": "2024-11-20",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm"
+    },
+    {
+     "date": "2024-11-07",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000300/nvda-20241107.htm"
+    },
+    {
+     "date": "2024-08-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/nvda-20240828.htm"
+    },
+    {
+     "date": "2024-08-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+    },
+    {
+     "date": "2024-07-02",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000206/nvda-20240626.htm"
+    },
+    {
+     "date": "2024-06-07",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm"
+    },
+    {
+     "date": "2024-05-29",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+    },
+    {
+     "date": "2024-05-22",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm"
+    },
+    {
+     "date": "2024-03-14",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000069/nvda-20240308.htm"
+    },
+    {
+     "date": "2024-02-21",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000028/nvda-20240221.htm"
+    },
+    {
+     "date": "2024-02-21",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+    },
+    {
+     "date": "2023-11-21",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm"
+    },
+    {
+     "date": "2023-11-21",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000225/nvda-20231121.htm"
+    },
+    {
+     "date": "2023-10-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm"
+    },
+    {
+     "date": "2023-10-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000217/nvda-20231017.htm"
+    },
+    {
+     "date": "2023-08-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm"
+    },
+    {
+     "date": "2023-08-23",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000171/nvda-20230823.htm"
+    },
+    {
+     "date": "2023-07-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000164/nvda-20230724.htm"
+    },
+    {
+     "date": "2023-06-27",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000146/nvda-20230622.htm"
+    },
+    {
+     "date": "2023-05-26",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000093/nvda-20230430.htm"
+    },
+    {
+     "date": "2023-05-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000087/nvda-20230524.htm"
+    },
+    {
+     "date": "2023-03-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000039/nvda-20230302.htm"
+    },
+    {
+     "date": "2023-02-24",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm"
+    },
+    {
+     "date": "2023-02-22",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000014/nvda-20230222.htm"
+    },
+    {
+     "date": "2022-11-18",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000166/nvda-20221030.htm"
+    },
+    {
+     "date": "2022-11-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000163/nvda-20221116.htm"
+    },
+    {
+     "date": "2022-09-01",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000151/nvda-20220831.htm"
+    },
+    {
+     "date": "2022-08-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000147/nvda-20220731.htm"
+    },
+    {
+     "date": "2022-08-31",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
+    },
+    {
+     "date": "2022-08-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000136/nvda-20220824.htm"
+    },
+    {
+     "date": "2022-08-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000133/nvda-20220808.htm"
+    },
+    {
+     "date": "2022-06-06",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000088/nvda-20220602.htm"
+    },
+    {
+     "date": "2022-05-27",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000079/nvda-20220501.htm"
+    },
+    {
+     "date": "2022-05-25",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000073/nvda-20220525.htm"
+    },
+    {
+     "date": "2022-03-18",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm"
+    },
+    {
+     "date": "2022-03-09",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000023/nvda-20220303.htm"
+    },
+    {
+     "date": "2022-02-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000008/nvda-20220216.htm"
+    },
+    {
+     "date": "2022-02-08",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm"
+    },
+    {
+     "date": "2021-11-22",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000163/nvda-20211031.htm"
+    },
+    {
+     "date": "2021-11-17",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000160/nvda-20211117.htm"
+    },
+    {
+     "date": "2021-08-20",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000131/nvda-20210801.htm"
+    },
+    {
+     "date": "2021-08-18",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000128/nvda-20210818.htm"
+    },
+    {
+     "date": "2021-06-28",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000117/nvda-20210628.htm"
+    },
+    {
+     "date": "2021-06-16",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312521192149/d80739d8k.htm"
+    },
+    {
+     "date": "2021-06-07",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000075/nvda-20210603.htm"
+    },
+    {
+     "date": "2021-05-26",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000064/nvda-20210502.htm"
+    },
+    {
+     "date": "2021-05-26",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000063/nvda-20210526.htm"
+    },
+    {
+     "date": "2021-05-21",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000056/nvda-20210521.htm"
+    },
+    {
+     "date": "2021-04-12",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000047/nvda-20210412.htm"
+    },
+    {
+     "date": "2021-03-19",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000034/nvda-20210315.htm"
+    },
+    {
+     "date": "2021-02-26",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm"
+    },
+    {
+     "date": "2021-02-24",
+     "form": "8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000007/nvda-20210224.htm"
+    }
+   ]
+  }
+ }
+}
